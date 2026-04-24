@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Food Menu - Premium Fast Food Showcase
 
 A high-end, full-stack fast food showcase application designed with a stunning modern "Food Tech" aesthetic.
@@ -55,3 +56,6 @@ To deploy this application for the client, you will need to host the frontend an
 - Express.js
 - Vanilla CSS
 - Context API
+=======
+# restaurant-menu
+>>>>>>> 3ed8606940f05ee89724832430eb5bda5bd69aef
