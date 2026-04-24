@@ -4,7 +4,7 @@
 import { createContext, useContext, useEffect, useState } from "react";
 
 // Backend API base URL
-const API_URL = "https://restaurant-menu-1-gwmb.onrender.com";
+const API_URL = "https://restaurant-menu-1-gwmb.onrender.com/api";
 
 const AppContext = createContext(null);
 
