@@ -1,17 +1,10 @@
 /**
  * AppStore.jsx — Global state management
- *
- * Provides: menu data (fetched from backend)
- * If the backend is offline, the app gracefully shows an empty menu
- * without crashing.
- *
- * Backend: Express server on http://localhost:3001
- * Data:    Persisted in db.json via the backend API
- */
+*/
 import { createContext, useContext, useEffect, useState } from "react";
 
-// Backend API base URL — change this if deploying to a remote server
-const API_URL = "http://localhost:3001/api";
+// Backend API base URL
+const API_URL = "https://restaurant-menu-1-gwmb.onrender.com";
 
 const AppContext = createContext(null);
 
